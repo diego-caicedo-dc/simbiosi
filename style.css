@@ -1,0 +1,139 @@
+:root {
+    --primary-color: #5D3FD3;
+    --secondary-color: #8A6FF0;
+    --accent-color: #FFC107;
+    --background-light: #F8F8F8;
+    --text-dark: #333;
+    --text-light: #FFF;
+    --card-bg: #FFFFFF;
+    --border-radius: 10px;
+}
+
+/* General */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka One', cursive;
+    color: var(--primary-color);
+}
+
+/* Header */
+.header {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 2em 0;
+    text-align: center;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--secondary-color);
+    padding: 1em 0;
+    position: sticky;
+    top: 0;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.navbar a:hover, .navbar a.active {
+    background-color: var(--primary-color);
+}
+
+/* Secciones */
+.container {
+    max-width: 960px;
+    margin: 2em auto;
+    padding: 0 1em;
+}
+
+.content-section {
+    background-color: var(--background-light);
+    padding: 2em;
+    margin-bottom: 2em;
+    border-radius: var(--border-radius);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 1.5em;
+    margin-bottom: 1em;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Interactivas */
+.interactive-card {
+    cursor: pointer;
+}
+
+.interactive-card .examples {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    margin-top: 1em;
+    padding: 0 1em;
+}
+
+.interactive-card.expanded .examples {
+    max-height: 300px;
+    padding: 1em;
+}
+
+.click-info {
+    font-size: 0.9em;
+    color: #666;
+    text-align: right;
+}
+
+/* Quote */
+.quote-card {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    text-align: center;
+    font-style: italic;
+    padding: 2em;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 1.5em 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar ul { flex-direction: column; }
+}
